@@ -1,0 +1,15 @@
+name: voicevox_service
+description: A Dart library for accessing common Voicevox Core APIs wrapper using, FFI.
+version: 0.1.0
+repository: https://github.com/sansuido/voicevox_service
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  ffi: ^2.1.4
+  voicevox_core: ^0.2.0
+  win32: ^5.15.0
+
+dev_dependencies:
+  halildurmus_lints: ^1.0.1
